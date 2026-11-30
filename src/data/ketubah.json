@@ -1,0 +1,20 @@
+[
+  {
+    "id": "jeruzalem-zlato",
+    "title": "Jeruzalém ve zlatě",
+    "technique": "Akvarel a zlacení na bavlněném papíru",
+    "dimensions": "50 × 70 cm",
+    "price": "12 500 Kč",
+    "image": "/images/jeruzalem-zlato.webp",
+    "description": "Ručně malovaná ketubah s motivem starého Jeruzaléma."
+  },
+  {
+    "id": "strom-zivota",
+    "title": "Strom života",
+    "technique": "Kvaš a přírodní pigmenty",
+    "dimensions": "40 × 50 cm",
+    "price": "Na zakázku",
+    "image": "/images/strom-zivota.webp",
+    "description": "Autorský návrh s možností doplnění jmen a data svatby."
+  }
+]
